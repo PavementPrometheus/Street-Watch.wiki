@@ -7,6 +7,7 @@ The system hosts itself at /pavement and allows for access through the general c
 # Interface
 The API allows for two main kinds of requests: batch, and individual. 
 
+## Creating Data
 For creation of data, both batch and individual requests are handled through the same interface. A POST request containing JSON can be send to /pavement. This will add the received data to the database.
 
 An example of a well formed request would be 
