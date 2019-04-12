@@ -27,7 +27,9 @@ and a response would be
     "message": "Inserted 2 documents"
 }` with a code of 200.
 
-
+## Retrieving Data
+## Updating Data
+## Deleting Data
 
 Specific results from requests can be seen on the [API help page](https://github.com/PavementPrometheus/Street-Watch/wiki/Database-API-Help).
 
