@@ -1,17 +1,17 @@
-Help on package app:
+# Help on package app:
 
-## NAME
+### NAME
     app
 
-## PACKAGE CONTENTS
+### PACKAGE CONTENTS
     pavement (package)
     tests (package)
 
-## CLASSES
+### CLASSES
     json.encoder.JSONEncoder(builtins.object)
         JSONTimeIDEncoder
 
-## FUNCTIONS
+### FUNCTIONS
     bad_request(error)
         400 error handler
     
@@ -35,19 +35,19 @@ Help on package app:
     page_not_found(error)
         404 error handler
 
-## DATA
+### DATA
     mongo = <flask_pymongo.PyMongo object>
 
-## FILE
+### FILE
     \pavementapp\app\__init__.py
 
 
-Help on module controllers:
+# Help on module controllers:
 
-## NAME
+### NAME
     controllers
 
-## FUNCTIONS
+### FUNCTIONS
     create_data()
         Creates a number of documents in the mongo database
         
@@ -197,12 +197,12 @@ Help on module controllers:
         Raises:
             none
 
-## DATA
+### DATA
     mongo = <flask_pymongo.PyMongo object>
     pavementAPI = <flask.blueprints.Blueprint object>
     request = <LocalProxy unbound>
 
-## FILE
+### FILE
     \pavementapp\app\pavement\controllers.py
 
 
