@@ -1,8 +1,28 @@
 # Overview
 The Mongodb interface API is implemented in flask and allows for restful access to the contained data. 
-The system hosts itself at /pavement and allows for access through the general crud requests of POST GET DELETE and PATCH. 
+The system hosts itself at /pavement and allows for access through the general crud requests of POST, GET, DELETE, and PATCH. 
 
 # Installation and Running
+The API runs in a docker container which will install the necessary libraries and applications for you. 
+
+As such, the installation process is more straight forward than for many other systems
+
+1. Download docker compose
+   - Windows: https://docs.docker.com/docker-for-windows/install/
+   - Mac    : https://docs.docker.com/docker-for-mac/install/
+   - Linux  : https://docs.docker.com/install/linux/docker-ce/ubuntu/ 
+2. a. Run the docker container
+   - `cd ~/Street-Watch/PavementApp`
+   - `docker-compose up --build`
+
+2. b. Run the test docker container
+   - `cd ~/Street-Watch/PavementApp`
+   - `docker-compose -f ~/Street-Watch/PavementApp/docker-compose.yml -f ~/Street-Watch/PavementApp/docker-compose.test.yml up --build`
+
+3. b. Test the API
+   - `docker exec flask python -m unittest`
+
+After all the initialization is complete, the server will be available at localhost:4000/pavement. 
 
 # Interface
 The API allows for two main kinds of requests: batch, and individual. 
