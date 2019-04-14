@@ -196,6 +196,30 @@
         
         Raises:
             none
+    insert_image(_id):
+        Queries the database for a specified document by ID, uploads an image,
+        and updates the document if found.
+
+        Takes user's image from an HTTP POST request and adds the data 
+        to the server. Also adds a image href to the database entry at the 
+        specified id.
+
+        Args:
+            None directly, takes image data from the request
+
+        Returns:
+            A pair (JSON: response, Int: response code)
+            which tells the user if their request was correct and tells
+            the user where their data can be accessed from.
+
+        Examples:
+            ({
+             "message":"Image added",
+             "href":"/pavement/images/507f1f77bcf86cd799439013.png"
+            }, 201)
+
+        Raises:
+            none
 
 ### DATA
     mongo = <flask_pymongo.PyMongo object>
