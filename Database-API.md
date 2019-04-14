@@ -94,6 +94,16 @@ and a response would be
 
 `{message:"Deleted _id: 5cb0f1dd29ea30000166f824"}` with a code of 200.
 
+## Adding images
+To add an image to an entry in the database, send a POST request to the object id of the entry you
+want to add the image to.
+
+The file should be named "file" and the file will be added to the entry in the database and an href
+will be returned to the sender.
+
+a response would be
+
+`{message:"Added image", href: "/pavement/images/5cb0f1dd29ea30000166f824.jpg"}` with a code of 201.
 
 More information can be seen on the [API help page](https://github.com/PavementPrometheus/Street-Watch/wiki/Database-API-Help).
 
