@@ -4,7 +4,7 @@ The City of Portland is attempting to gather data on traffic patterns to increas
 
 ## Who We Are
 **Miles Davies** - Real-time Object Detection  
-**Stephanie Hughes** - Face Detection  
+**Stephanie Hughes** - [Face Detection](https://github.com/PavementPrometheus/Street-Watch/wiki/Face-Detection)  
 **Mazen Alotaibi** - Multi-object Tracking  
 **Ian McQuoid** - Data Analysis  
 
