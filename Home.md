@@ -7,3 +7,7 @@ The City of Portland is attempting to gather data on traffic patterns to increas
 **Stephanie Hughes** - Face Detection  
 **Mazen Alotaibi** - Multi-object Tracking  
 **Ian McQuoid** - Data Analysis  
+
+**Dr. Fuxin Li** - Main Client
+**Dr. Dominguez** - City of Portland Representative 
+**Chanho Kim** - Technical Advisor
