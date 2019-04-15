@@ -5,6 +5,16 @@ The detection and obfuscation of pedestrian faces allow our project to retain im
 
 **blur_faces.py:** Detects the faces of pedestrians and outputs the confidence and obfuscated faces 
 
+### Table of Contents 
+* [Project Integration](Integration-within-the-project)    
+* [Requirements Installation](Installation-of-Requirements)    
+* [Execution Options](Program-execution-options)    
+  * [Functionality Testing](For-testing-functionality)    
+  * [Specific Testing](For-testing-specific-images)     
+  * [Example Run and Output](Example-run)   
+* [Input Variation](Input-variation)
+* [Feature-based Method](Feature-based-Facial-Detection)  
+
 # Integration within the project
 The object detection algorithm outputs images (frame-by-frame) of detected pedestrians with a text file containing the frame number and pedestrian coordinates. The face detection algorithm then uses those coordinates to pinpoint areas of the image to detect and obscure the pedestrian's face. By default, in case image quality or environmental conditions do not allow for clear detection, the full body of the pedestrian will be obscured. This allows for pedestrian's identities to stay private, no matter the situation. The facial detection program outputs the image with the fully detected and obscured faces of pedestrians to then be stored in the database.
 
@@ -14,8 +24,9 @@ Please ensure all needed requirements are installed by running the following com
 
 # Program execution options:
 ## For testing functionality:   
-**1) Run ```test.sh```** - this is a demo script that will take in pre-selected images and output them, running both detect_faces.py and blur_faces.py  
-   
+**1) Run ```test.sh```** - This is a demo script that will take in pre-selected images and output them, running both detect_faces.py and blur_faces.py  
+
+## For testing specific images:
 **2) Run the following command:**  
 ```python <py_file_name> --image <image_name> --prototxt deploy.prototxt --model res10_300x300_ssd_iter_140000.caffemodel```   
    
@@ -31,7 +42,6 @@ Please ensure all needed requirements are installed by running the following com
 
 ### Example run:  
 ```python detect_faces.py --image michael_scott.jpg --prototxt deploy.prototxt --model res10_300x300_ssd_iter_140000.caffemodel```
-
 
 ### Example output: 
 After running the previous command, example output would be:   
