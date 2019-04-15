@@ -53,15 +53,15 @@ After running the previous command, example output would be:
 # Input variation
 Due to the feature-based method, the face detection program is able to detect pedestrians at varying angles and depths. A variety of images were tested to accunt for real-world situations. 
 ### Input images:  
-<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/hipsters.jpg" width="250" height="250px">
-<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/seniors.jpg" width="330" height="250px">
-<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/texting.jpg" width="210" height="250px">
+<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/hipsters.jpg" width="270" height="270px">
+<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/texting.jpg" width="230" height="270px">  
+<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/seniors.jpg" width="350" height="270px">
       
 ### Output images:  
  
-<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/output/hipsters_blur.JPG" width="250px" height="250px">
-<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/output/seniors_blur.JPG" width="330px" height="250px">
-<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/output/texting_blur.JPG" width="210px" height="250px">   
+<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/output/hipsters_blur.JPG" width="270px" height="270px">
+<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/output/texting_blur.JPG" width="230px" height="270px">   
+<img src="https://github.com/PavementPrometheus/Street-Watch/blob/master/Facial_Detection/output/seniors_blur.JPG" width="350px" height="270px">
 
 # Feature-based Facial Detection
 <img align="left" src="https://ibug.doc.ic.ac.uk/media/uploads/images/research/static_facial_features/point_detection_research_slide.png" width="360px" height="220px">  
