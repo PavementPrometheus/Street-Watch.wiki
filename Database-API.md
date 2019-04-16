@@ -26,13 +26,13 @@ As such, the installation process is more straight forward than for many other s
 
 2. a. Run the docker container (Assumed from linux)
    - `sudo dockerd &`
-   - `cd ~/Street-Watch/PavementApp`
+   - `cd ~/Street-Watch`
    - `docker-compose up --build`
 
 2. b. Run the test docker container
    - `sudo dockerd &`
-   - `cd ~/Street-Watch/PavementApp`
-   - `docker-compose -f ~/Street-Watch/PavementApp/docker-compose.yml -f ~/Street-Watch/PavementApp/docker-compose.test.yml up --build`
+   - `cd ~/Street-Watch`
+   - `docker-compose -f ~/Street-Watch/docker-compose.yml -f ~/Street-Watch/docker-compose.test.yml up --build`
 
 3. b. Test the API
    - `docker exec flask python -m unittest`
