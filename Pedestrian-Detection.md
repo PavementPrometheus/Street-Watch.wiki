@@ -3,7 +3,7 @@ Pedestrian detection allows our project to optimize face detection in identifyin
 
 **video_demo.py:** Takes a video input, detects pedestrians, and stores all regions of interest values in a CSV formatted file along with a saved frame. These are both used by the Face Detection 
 
-#Requirements For Setup
+# Requirements For Setup
 
 1. Download Anaconda3
 2. Download Pytorch 1.0 from Anaconda prompt
