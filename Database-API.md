@@ -110,4 +110,6 @@ a response would be
 
 More information can be seen on the [API help page](https://github.com/PavementPrometheus/Street-Watch/wiki/Database-API-Help).
 
+# Trouble Shooting
+
 # Updates
