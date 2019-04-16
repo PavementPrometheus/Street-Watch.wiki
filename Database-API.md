@@ -3,15 +3,15 @@ The Mongodb interface API is implemented in flask and allows for restful access 
 The system hosts itself at /pavement and allows for access through the general crud requests of POST, GET, DELETE, and PATCH. 
 
 ### Table of Contents 
-* [Running the API](Installation-and-Running)    
-* [Using the API](Interface)    
-  * [Creating](Program-execution-options)    
-  * [Retrieving Data](Retrieving-Data)    
-  * [Updating Data](Updating-Data)     
-  * [Deleting Data](Deleting-Data)   
-  * [Adding Images](Adding-Images)
-* [Troubleshooting](Troubleshooting)
-* [Updates](Updates)  
+* [Running the API](#Installation-and-Running)    
+* [Using the API](#Interface)    
+  * [Creating](#Program-execution-options)    
+  * [Retrieving Data](#Retrieving-Data)    
+  * [Updating Data](#Updating-Data)     
+  * [Deleting Data](#Deleting-Data)   
+  * [Adding Images](#Adding-Images)
+* [Troubleshooting](#Troubleshooting)
+* [Updates](#Updates)  
 
 
 # Installation and Running
