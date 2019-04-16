@@ -11,11 +11,14 @@ As such, the installation process is more straight forward than for many other s
    - Windows: https://docs.docker.com/docker-for-windows/install/
    - Mac    : https://docs.docker.com/docker-for-mac/install/
    - Linux  : https://docs.docker.com/install/linux/docker-ce/ubuntu/ 
-2. a. Run the docker container
+
+2. a. Run the docker container (Assumed from linux)
+   - `sudo dockerd &`
    - `cd ~/Street-Watch/PavementApp`
    - `docker-compose up --build`
 
 2. b. Run the test docker container
+   - `sudo dockerd &`
    - `cd ~/Street-Watch/PavementApp`
    - `docker-compose -f ~/Street-Watch/PavementApp/docker-compose.yml -f ~/Street-Watch/PavementApp/docker-compose.test.yml up --build`
 
