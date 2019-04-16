@@ -123,7 +123,7 @@ a response would be
 More information can be seen on the [API help page](https://github.com/PavementPrometheus/Street-Watch/wiki/Database-API-Help).
 
 # Troubleshooting
-**Cannot access localhost:4000**  
+## Cannot access localhost:4000  
 After building the container through the ```docker-compose up --build``` command, if no url is showing to access the Web API (ex: localhost:4000):
 - If using the Docker Toolbox, open the Kinematic Docker API 
 - Find the Access URL on the righthand side (ex: 192.168.99.100:4000)
