@@ -19,6 +19,7 @@ The detection and obfuscation of pedestrian faces allow our project to retain im
 The object detection algorithm outputs images (frame-by-frame) of detected pedestrians with a text file containing the frame number and pedestrian coordinates. The face detection algorithm then uses those coordinates to pinpoint areas of the image to detect and obscure the pedestrian's face. By default, in case image quality or environmental conditions do not allow for clear detection, the full body of the pedestrian will be obscured. This allows for pedestrian's identities to stay private, no matter the situation. The facial detection program outputs the image with the fully detected and obscured faces of pedestrians to then be stored in the database.
 
 # Installation of Requirements  
+First, make sure your local machine is running python version 2.7. If not, download it here: [Python 2.7](https://www.python.org/downloads/)  
 Please ensure all needed requirements are installed by running the following command with the given requirements.txt:   
 ```pip install -r requirements.txt```
 
